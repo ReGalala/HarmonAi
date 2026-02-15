@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+.env.*
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Model files
+*.h5
+*.ckpt
+*.data-*
+*.index
+*.meta
+
+# Pretrained models
+server/prediction_service/pretrained_models/
+
+# Large test data
+testing_data/
+
+# Build
+dist/
+build/
